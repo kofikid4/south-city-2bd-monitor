@@ -1,14 +1,13 @@
 <!-- STATUS:START -->
-## Latest check: 2026-12-04 11:07 AM PST (source: portal)
+## Latest check: 2026-12-04 5:49 PM PST (source: portal)
 
-> Warning: Marketing page yielded no unit cards in-browser (likely a bot check); enrichment skipped this run.
 ### Currently available 2-bed units
 
 | Unit | Bldg | Floor | Faces | Price | $/SF | Bd/Ba | Sq Ft | Move-in | Plan |
 |---|---|---|---|---|---|---|---|---|---|
-| 01-4088 | East | 4 |  | $5,122 | $4.86 | 2/2 | 1,054 | 2027-01-14 |  |
-| 01-3030 | West | 3 |  | $5,177 | $4.57 | 2/2 | 1,134 | 2027-01-14 |  |
-| 01-1027 | West | 1 |  | $5,355 | $5.08 | 2/2 | 1,054 | 2026-12-24 |  |
+| 01-4088 | East | 4 | South | $5,122 | $4.86 | 2/2 | 1,054 | 2027-01-14 | [2 Bedrooms A](https://media.equityapartments.com/image/upload/f_auto,q_auto,b_white/4062-FP-5167-2-2-1054) |
+| 01-3030 | West | 3 | West | $5,177 | $4.57 | 2/2 | 1,134 | 2027-01-14 | [2 Bedrooms C](https://media.equityapartments.com/image/upload/f_auto,q_auto,b_white/4062-FP-5170-2-2-1134) |
+| 01-1027 | West | 1 | West | $5,355 | $5.08 | 2/2 | 1,054 | 2026-12-24 | [2 Bedrooms A](https://media.equityapartments.com/image/upload/f_auto,q_auto,b_white/4062-FP-5167-2-2-1054) |
 
 
 ### Leased or delisted since tracking began
@@ -27,9 +26,9 @@
 
 
 **Where they are** (see site map below):
-- **01-4088**: East building, floor 4 — inner east wing, garage-adjacent
-- **01-3030**: West building, floor 3 — inner south wing, garage-adjacent
-- **01-1027**: West building, floor 1 — inner south wing, garage-adjacent
+- **01-4088**: East building, floor 4, faces South — inner east wing, garage-adjacent
+- **01-3030**: West building, floor 3, faces West — inner south wing, garage-adjacent
+- **01-1027**: West building, floor 1, faces West — inner south wing, garage-adjacent
 
 
 **Building legend**:
