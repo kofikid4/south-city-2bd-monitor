@@ -1,5 +1,5 @@
 <!-- STATUS:START -->
-## Latest check: 2026-12-05 5:01 PM PST (source: portal)
+## Latest check: 2026-12-06 12:54 AM PST (source: portal)
 
 > Warning: Marketing page yielded no unit cards in-browser (likely a bot check); enrichment skipped this run.
 ### Currently available 2-bed units
@@ -8,7 +8,6 @@
 |---|---|---|---|---|---|---|---|---|---|
 | 01-4088 | East | 4 |  | $5,117 | $4.85 | 2/2 | 1,054 | 2027-01-14 |  |
 | 01-3030 | West | 3 |  | $5,172 | $4.56 | 2/2 | 1,134 | 2027-01-14 |  |
-| 01-1027 | West | 1 |  | $5,250 | $4.98 | 2/2 | 1,054 | 2026-12-24 |  |
 
 
 ### Leased or delisted since tracking began
@@ -29,7 +28,6 @@
 **Where they are** (see site map below):
 - **01-4088**: East building, floor 4 — inner east wing, garage-adjacent
 - **01-3030**: West building, floor 3 — inner south wing, garage-adjacent
-- **01-1027**: West building, floor 1 — inner south wing, garage-adjacent
 
 
 **Building legend**:
