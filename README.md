@@ -1,14 +1,14 @@
 <!-- STATUS:START -->
-## Latest check: 2026-12-12 3:10 AM PST (source: portal)
+## Latest check: 2026-12-12 6:58 PM PST (source: portal)
 
 > Warning: Marketing page yielded no unit cards in-browser (likely a bot check); enrichment skipped this run.
 ### Currently available 2-bed units
 
 | Unit | Bldg | Floor | Faces | Price | $/SF | Bd/Ba | Sq Ft | Move-in | Plan |
 |---|---|---|---|---|---|---|---|---|---|
-| 01-4088 | East | 4 |  | $5,172 | $4.91 | 2/2 | 1,054 | 2027-01-14 |  |
-| 01-3030 | West | 3 |  | $5,227 | $4.61 | 2/2 | 1,134 | 2027-01-14 |  |
-| 01-1027 | West | 1 |  | $5,250 | $4.98 | 2/2 | 1,054 | 2026-12-24 |  |
+| 01-1027 | West | 1 |  | $4,980 | $4.72 | 2/2 | 1,054 | 2026-12-24 |  |
+| 01-4088 | East | 4 |  | $5,092 | $4.83 | 2/2 | 1,054 | 2027-01-14 |  |
+| 01-3030 | West | 3 |  | $5,147 | $4.54 | 2/2 | 1,134 | 2027-01-14 |  |
 
 
 ### Leased or delisted since tracking began
@@ -28,9 +28,9 @@
 
 
 **Where they are** (see site map below):
+- **01-1027**: West building, floor 1 — inner south wing, garage-adjacent
 - **01-4088**: East building, floor 4 — inner east wing, garage-adjacent
 - **01-3030**: West building, floor 3 — inner south wing, garage-adjacent
-- **01-1027**: West building, floor 1 — inner south wing, garage-adjacent
 
 
 **Building legend**:
