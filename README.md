@@ -1,14 +1,14 @@
 <!-- STATUS:START -->
-## Latest check: 2026-12-15 5:15 PM PST (source: portal)
+## Latest check: 2026-12-16 4:29 AM PST (source: portal)
 
 > Warning: Marketing page yielded no unit cards in-browser (likely a bot check); enrichment skipped this run.
 ### Currently available 2-bed units
 
 | Unit | Bldg | Floor | Faces | Price | $/SF | Bd/Ba | Sq Ft | Move-in | Plan |
 |---|---|---|---|---|---|---|---|---|---|
-| 01-1027 | West | 1 |  | $5,130 | $4.87 | 2/2 | 1,054 | 2026-12-24 |  |
-| 01-4088 | East | 4 |  | $5,197 | $4.93 | 2/2 | 1,054 | 2027-01-14 |  |
-| 01-3030 | West | 3 |  | $5,252 | $4.63 | 2/2 | 1,134 | 2027-01-14 |  |
+| 01-1027 | West | 1 |  | $4,985 | $4.73 | 2/2 | 1,054 | 2026-12-24 |  |
+| 01-4088 | East | 4 |  | $5,102 | $4.84 | 2/2 | 1,054 | 2027-01-14 |  |
+| 01-3030 | West | 3 |  | $5,157 | $4.55 | 2/2 | 1,134 | 2027-01-14 |  |
 
 
 ### Leased or delisted since tracking began
