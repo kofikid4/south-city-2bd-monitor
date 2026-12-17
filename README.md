@@ -1,5 +1,5 @@
 <!-- STATUS:START -->
-## Latest check: 2026-12-16 1:47 PM PST (source: portal)
+## Latest check: 2026-12-16 6:28 PM PST (source: portal)
 
 ### Currently available 2-bed units
 
