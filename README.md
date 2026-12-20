@@ -1,5 +1,5 @@
 <!-- STATUS:START -->
-## Latest check: 2026-12-20 5:22 AM PST (source: portal)
+## Latest check: 2026-12-20 10:25 AM PST (source: portal)
 
 > Warning: Marketing page yielded no unit cards in-browser (likely a bot check); enrichment skipped this run.
 ### Currently available 2-bed units
