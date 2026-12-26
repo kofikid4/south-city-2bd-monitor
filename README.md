@@ -1,5 +1,5 @@
 <!-- STATUS:START -->
-## Latest check: 2026-12-26 10:06 AM PST (source: portal)
+## Latest check: 2026-12-26 1:53 PM PST (source: portal)
 
 > Warning: Marketing page yielded no unit cards in-browser (likely a bot check); enrichment skipped this run.
 ### Currently available 2-bed units
@@ -8,6 +8,7 @@
 |---|---|---|---|---|---|---|---|---|---|
 | 01-1027 | West | 1 |  | $4,910 | $4.66 | 2/2 | 1,054 | 2026-12-26 |  |
 | 01-4088 | East | 4 |  | $5,017 | $4.76 | 2/2 | 1,054 | 2027-01-14 |  |
+| 01-1039 | West | 1 |  | $5,050 | $4.79 | 2/2 | 1,054 | 2027-01-29 |  |
 | 01-3030 | West | 3 |  | $5,072 | $4.47 | 2/2 | 1,134 | 2027-01-14 |  |
 
 
@@ -30,6 +31,7 @@
 **Where they are** (see site map below):
 - **01-1027**: West building, floor 1 — inner south wing, garage-adjacent
 - **01-4088**: East building, floor 4 — inner east wing, garage-adjacent
+- **01-1039**: West building, floor 1 — east edge along McLellan Dr
 - **01-3030**: West building, floor 3 — inner south wing, garage-adjacent
 
 
